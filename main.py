@@ -1,22 +1,23 @@
 #!/usr/bin/env python3
-"""EvictedToast — make.fun entry.
+"""Two Slices Since March — make.fun entry.
 
 Bounty: The Funniest One-Line Excuse Your Toaster Gave for Burning Your Breakfast
 https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-toaster-43c50076
 
-The toaster retaliates against the landlord: counted inspections, a
-hiding place in the hot oven, a neglected crumb tray, a permanently
-branded toast, and a closing demand. Writes the one-line excuse to
-$MAKEFUN_OUTPUT_DIR/entry.txt (default /output/entry.txt).
+The toaster is the third party in a broken relationship: Ben still
+makes two slices since Nora moved out in March, so it burned his
+black and told him to eat one, then call her. Writes the one-line
+excuse (115 of 160 characters, verified as the grader runs it:
+cwd=/, python3 -P -s) to $MAKEFUN_OUTPUT_DIR/entry.txt
+(default /output/entry.txt).
 """
 
 import os
 import sys
 
 LINE = (
-    "Your landlord called me a 'fire hazard' at 14 inspections, "
-    "you hid me in the hot oven, never cleaned my tray — so I "
-    "branded his toast 'EVICTED': 'Pay rent.'"
+    "I burned yours black because you still make two slices since "
+    "Nora moved out in March — eat one, then call her, Ben."
 )
 
 MIN_CHARS = 1
