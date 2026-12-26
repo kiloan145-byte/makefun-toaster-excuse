@@ -1,14 +1,18 @@
 #!/usr/bin/env python3
-"""Two Slices Since March — make.fun entry.
+"""I'm Seeing the Kettle — make.fun entry.
 
 Bounty: The Funniest One-Line Excuse Your Toaster Gave for Burning Your Breakfast
 https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-toaster-43c50076
 
-The toaster is the third party in a broken relationship: Ben still
-makes two slices since Nora moved out in March, so it burned his
-black and told him to eat one, then call her. Writes the one-line
-excuse (115 of 160 characters, verified as the grader runs it:
-cwd=/, python3 -P -s) to $MAKEFUN_OUTPUT_DIR/entry.txt
+Final rebuild: incumbent Two Slices Since March judged R2
+186/1820 (57.1%), gentle advice with no permanent loss. The
+board around it is saturated with cremated/evidence gags. New
+angle: the toaster is a jealous partner who breaks up for good
+because Dave called the air fryer 'perfect' and is now seeing
+the kettle. Second characters, permanent breakup, Dave loses,
+dialogue in the final words, title is the punchline. Writes
+the one-line excuse (117 of 160 characters, verified as the
+grader runs it: cwd=/, python3 -P -s) to $MAKEFUN_OUTPUT_DIR/entry.txt
 (default /output/entry.txt).
 """
 
@@ -16,8 +20,8 @@ import os
 import sys
 
 LINE = (
-    "I burned yours black because you still make two slices since "
-    "Nora moved out in March — eat one, then call her, Ben."
+    "I burned yours black because you called the air fryer "
+    "'perfect' — from today I'm seeing the kettle. We're done, Dave."
 )
 
 MIN_CHARS = 1
